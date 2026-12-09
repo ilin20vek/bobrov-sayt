@@ -36,6 +36,9 @@ h1,h2,h3,h4{margin:0}
 .shapka .w{display:flex;align-items:center;gap:28px;height:60px}
 .marka{display:flex;align-items:center;gap:10px;color:var(--tx);text-decoration:none;font:700 22px/1 'Sofia Sans';letter-spacing:.005em;white-space:nowrap}
 .marka i{font-style:normal;display:grid;place-items:center;width:34px;height:34px;border:1.5px solid var(--ak);border-radius:50%;font:800 16px/1 var(--hd);color:var(--ak)}
+.telshapka{color:var(--tx);text-decoration:none;font:800 17px/1 'Sofia Sans';white-space:nowrap;padding:9px 4px}
+.telshapka:hover{color:var(--ak)}
+.podval a[href^="tel:"]{color:inherit}
 .menu{display:flex;gap:4px;margin-left:auto}
 .menu a{color:var(--tx2);text-decoration:none;font:700 15px/1 'Sofia Sans';padding:9px 11px;border-radius:999px;white-space:nowrap}
 .menu a:hover{background:rgba(255,106,0,.14);color:var(--tx)}
@@ -229,6 +232,8 @@ podval,.podval{display:grid;grid-template-columns:1.2fr 2fr 1.2fr;gap:28px;margi
 @media(max-width:1000px){
   .galereya{grid-template-columns:1fr 1fr}
   .shapka .w{flex-wrap:wrap;height:auto;gap:4px 16px;padding-top:10px;padding-bottom:6px}
+  .marka{order:1}.telshapka{order:2;margin-left:auto}.menu{order:3}
+  .telshapka{font-size:15px;padding:9px 0}
   .menu{margin-left:-11px;width:calc(100% + 22px);overflow-x:auto;scrollbar-width:none;padding-bottom:4px}
   .menu::-webkit-scrollbar{display:none}
   html{scroll-padding-top:104px}
@@ -248,6 +253,7 @@ podval,.podval{display:grid;grid-template-columns:1.2fr 2fr 1.2fr;gap:28px;margi
   .podval{grid-template-columns:1fr}
   .podval .meta{text-align:left}
 }
+@media(max-width:430px){.marka{font-size:19px;gap:8px}.marka i{width:30px;height:30px}.telshapka{font-size:14.5px}}
 @media(max-width:640px){
   .forma{padding:24px 18px 22px}
   .form-fields{grid-template-columns:1fr;gap:0}
@@ -299,6 +305,7 @@ podval,.podval{display:grid;grid-template-columns:1.2fr 2fr 1.2fr;gap:28px;margi
       <a href="#biography">Биография</a>
       <a href="#contacts" class="sv">Контакты</a>
     </nav>
+    <a class="telshapka" href="tel:+79309309393" aria-label="Позвонить: +7 930 930-93-93">+7&nbsp;930&nbsp;930-93-93</a>
   </div>
 </header>
 
@@ -325,6 +332,7 @@ podval,.podval{display:grid;grid-template-columns:1.2fr 2fr 1.2fr;gap:28px;margi
         <a class="b" href="#contacts">Обсудить сотрудничество</a>
       </div>
       <div class="knopki svyaz">
+        <a class="b kont" href="tel:+79309309393" aria-label="Позвонить Дмитрию Боброву: +7 930 930-93-93">+7&nbsp;930&nbsp;930-93-93</a>
         <a class="b kont" href="https://t.me/bobrovdmitriy" target="_blank" rel="noopener" aria-label="Telegram Дмитрия Боброва, откроется в новой вкладке">Telegram</a>
         <a class="b kont" href="https://vk.ru/dmitrybobrov1" target="_blank" rel="noopener" aria-label="VK Дмитрия Боброва, откроется в новой вкладке">VK</a>
         <a class="b kont" href="https://max.ru/join/fOqkqiDusU3hGIqZc2rFRjQWe0LAFePGLvWcIXuAhAk" target="_blank" rel="noopener" aria-label="MAX Дмитрия Боброва, откроется в новой вкладке">MAX</a>
@@ -665,7 +673,8 @@ podval,.podval{display:grid;grid-template-columns:1.2fr 2fr 1.2fr;gap:28px;margi
     <p class="nom">Контакты</p>
     <h2 id="contacts-title">Если вам нужен разговор на уровне смысла, системы и решения - давайте обсудим задачу.</h2>
     <p class="tx2" style="max-width:40em">Связаться с Дмитрием Бобровым, чтобы обсудить сотрудничество, выступление на мероприятии, получить экспертную поддержку, а также ознакомиться с материалами можно, выбрав любой удобный канал.<br>Вы также можете воспользоваться формой для обратной связи.</p>
-    <div class="knopki" style="margin-top:26px"><a class="b ak" href="https://t.me/bobrovdmitriy" target="_blank" rel="noopener" aria-label="Telegram Дмитрия Боброва, откроется в новой вкладке">Telegram</a>
+    <div class="knopki" style="margin-top:26px"><a class="b ak" href="tel:+79309309393" aria-label="Позвонить Дмитрию Боброву: +7 930 930-93-93">Позвонить +7&nbsp;930&nbsp;930-93-93</a>
+        <a class="b " href="https://t.me/bobrovdmitriy" target="_blank" rel="noopener" aria-label="Telegram Дмитрия Боброва, откроется в новой вкладке">Telegram</a>
         <a class="b " href="https://vk.ru/dmitrybobrov1" target="_blank" rel="noopener" aria-label="VK Дмитрия Боброва, откроется в новой вкладке">VK</a>
         <a class="b " href="https://max.ru/join/fOqkqiDusU3hGIqZc2rFRjQWe0LAFePGLvWcIXuAhAk" target="_blank" rel="noopener" aria-label="MAX Дмитрия Боброва, откроется в новой вкладке">MAX</a>
         <a class="b " href="https://www.youtube.com/@DmitriBobrov" target="_blank" rel="noopener" aria-label="YouTube Дмитрия Боброва, откроется в новой вкладке">YouTube</a>
@@ -688,7 +697,7 @@ podval,.podval{display:grid;grid-template-columns:1.2fr 2fr 1.2fr;gap:28px;margi
       <noscript><p class="form-status">Для отправки формы включите JavaScript в настройках браузера.</p></noscript>
     </form>
     <footer class="podval">
-      <div><p>Дмитрий Викторович Бобров</p></div>
+      <div><p>Дмитрий Викторович Бобров</p><p><a href="tel:+79309309393">+7&nbsp;930&nbsp;930-93-93</a></p></div>
       <nav aria-label="Разделы">
         <a href="#institute">Институт</a><a href="#science">Наука</a><a href="#experience">Управление</a><a href="#expertise">Экспертиза</a><a href="#speaking">Выступления</a><a href="#biography">Биография</a><a href="#contacts">Контакты</a>
       </nav>
